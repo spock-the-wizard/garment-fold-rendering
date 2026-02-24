@@ -6,7 +6,7 @@
   
   <!-- Primary Meta Tags -->
   <!-- TODO: Replace with your paper title and author names -->
-  <meta name="title" content="PAPER_TITLE - AUTHOR_NAMES">
+  <meta name="title" content="Neural Local Inter-reflection Modeling for Garment Fold Rendering - AUTHOR_NAMES">
   <!-- TODO: Write a compelling 150-160 character description of your research -->
   <meta name="description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
   <!-- TODO: Add 5-10 relevant keywords for your research area -->
@@ -74,7 +74,7 @@
 
 
   <!-- TODO: Replace with your paper title and authors -->
-  <title>PAPER_TITLE - AUTHOR_NAMES | Academic Research</title>
+  <title>Neural Local Inter-reflection Modeling for Garment Fold Rendering - Jooeun Son, Nuri Ryu AUTHOR NAMES | Academic Research</title>
   
   <!-- Favicon and App Icons -->
   <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
@@ -101,6 +101,18 @@
   <!-- Fonts - Optimized loading -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   
+  <!-- MathJax for LaTeX math rendering -->
+  <script>
+    MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
   <!-- Defer non-critical JavaScript -->
   <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
@@ -195,26 +207,26 @@
     </button>
     <div class="more-works-dropdown" id="moreWorksDropdown">
       <div class="dropdown-header">
-        <h4>More Works from Our Lab</h4>
+        <h4>More Works</h4>
         <button class="close-btn" onclick="toggleMoreWorks()">
           <i class="fas fa-times"></i>
         </button>
       </div>
       <div class="works-list">
         <!-- TODO: Replace with your lab's related works -->
-        <a href="https://arxiv.org/abs/PAPER_ID_1" class="work-item" target="_blank">
+        <a href="https://spock-the-wizard.github.io/shape-adaptive-IR/" class="work-item" target="_blank">
           <div class="work-info">
             <!-- TODO: Replace with actual paper title -->
-            <h5>Paper Title 1</h5>
+            <h5>Inverse Rendering of Translucent Objects using Shape-adaptive Importance Sampling</h5>
             <!-- TODO: Replace with brief description -->
-            <p>Brief description of the work and its main contribution.</p>
+            <p>A finite-difference method for accurately estimating scattering parameter gradients using a neural shape-adaptive BSSRDF.</p>
             <!-- TODO: Replace with venue and year -->
-            <span class="work-venue">Conference/Journal 2024</span>
+            <span class="work-venue">Pacific Graphics 2024</span>
           </div>
           <i class="fas fa-external-link-alt"></i>
         </a>
         <!-- TODO: Add more related works or remove extra items -->
-        <a href="https://arxiv.org/abs/PAPER_ID_2" class="work-item" target="_blank">
+        <!-- <a href="https://arxiv.org/abs/PAPER_ID_2" class="work-item" target="_blank">
           <div class="work-info">
             <h5>Paper Title 2</h5>
             <p>Brief description of the work and its main contribution.</p>
@@ -229,7 +241,7 @@
             <span class="work-venue">Conference/Journal 2023</span>
           </div>
           <i class="fas fa-external-link-alt"></i>
-        </a>
+        </a> -->
       </div>
     </div>
   </div>
@@ -241,30 +253,36 @@
         <div class="columns is-centered">
           <div class="column has-text-centered">
             <!-- TODO: Replace with your paper title -->
-            <h1 class="title is-1 publication-title">Academic Project Page</h1>
+            <h1 class="title is-1 publication-title">Neural Local Inter-reflection Modeling for Garment Fold Rendering</h1>
             <div class="is-size-5 publication-authors">
               <!-- TODO: Replace with your paper authors and their personal links -->
               <span class="author-block">
-                <a href="FIRST AUTHOR PERSONAL LINK" target="_blank">First Author</a><sup>*</sup>,</span>
+                <a href="FIRST AUTHOR PERSONAL LINK" target="_blank">Jooeun Son</a><sup class="inst-sup">1</sup>,</span>
                 <span class="author-block">
-                  <a href="SECOND AUTHOR PERSONAL LINK" target="_blank">Second Author</a><sup>*</sup>,</span>
+                  <a href="SECOND AUTHOR PERSONAL LINK" target="_blank">Nuri Ryu</a><sup class="inst-sup">1</sup>,</span>
                   <span class="author-block">
-                    <a href="THIRD AUTHOR PERSONAL LINK" target="_blank">Third Author</a>
+                    <a href="THIRD AUTHOR PERSONAL LINK" target="_blank">Gyoonseo Kim</a><sup class="inst-sup">1</sup>,
+                  </span>
+                  <span class="author-block">
+                    <a href="THIRD AUTHOR PERSONAL LINK" target="_blank">Joo Ho Lee</a><sup class="inst-sup">2</sup>,
+                  </span>
+                  <span class="author-block">
+                    <a href="THIRD AUTHOR PERSONAL LINK" target="_blank">Seungyong Lee</a><sup class="inst-sup">1</sup>
                   </span>
                   </div>
 
                   <div class="is-size-5 publication-authors">
                     <!-- TODO: Replace with your institution and conference/journal info -->
-                    <span class="author-block">Institution Name<br>Conference name and year</span>
+                    <span class="author-block">POSTECH<sup class="inst-sup">1</sup>, Sogang University<sup class="inst-sup">2</sup><br>Eurographics 2026</span>
                     <!-- TODO: Remove this line if no equal contribution -->
-                    <span class="eql-cntrb"><small><br><sup>*</sup>Indicates Equal Contribution</small></span>
+                    <!-- <span class="eql-cntrb"><small><br><sup>*</sup>Indicates Equal Contribution</small></span> -->
                   </div>
 
                   <div class="column has-text-centered">
                     <div class="publication-links">
                          <!-- TODO: Update with your arXiv paper ID -->
                       <span class="link-block">
-                        <a href="https://arxiv.org/pdf/<ARXIV PAPER ID>.pdf" target="_blank"
+                        <a href="static/pdfs/main.pdf" target="_blank"
                         class="external-link button is-normal is-rounded is-dark">
                         <span class="icon">
                           <i class="fas fa-file-pdf"></i>
@@ -275,7 +293,7 @@
 
                     <!-- TODO: Add your supplementary material PDF or remove this section -->
                     <span class="link-block">
-                      <a href="static/pdfs/supplementary_material.pdf" target="_blank"
+                      <a href="static/pdfs/suppl.pdf" target="_blank"
                       class="external-link button is-normal is-rounded is-dark">
                       <span class="icon">
                         <i class="fas fa-file-pdf"></i>
@@ -286,12 +304,22 @@
 
                   <!-- TODO: Replace with your GitHub repository URL -->
                   <span class="link-block">
+                    <a href="static/videos/suppl.mp4" target="_blank"
+                    class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fas fa-video"></i>
+                    </span>
+                    <span>Video</span>
+                  </a>
+                </span>
+
+                  <span class="link-block">
                     <a href="https://github.com/YOUR REPO HERE" target="_blank"
                     class="external-link button is-normal is-rounded is-dark">
                     <span class="icon">
                       <i class="fab fa-github"></i>
                     </span>
-                    <span>Code</span>
+                    <span>Code (Coming Soon)</span>
                   </a>
                 </span>
 
@@ -302,7 +330,7 @@
                   <span class="icon">
                     <i class="ai ai-arxiv"></i>
                   </span>
-                  <span>arXiv</span>
+                  <span>arXiv (Coming Soon)</span>
                 </a>
               </span>
             </div>
@@ -319,13 +347,17 @@
   <div class="container is-max-desktop">
     <div class="hero-body">
       <!-- TODO: Replace with your teaser video -->
-      <video poster="" id="tree" autoplay controls muted loop height="100%" preload="metadata">
-        <!-- TODO: Add your video file path here -->
-        <source src="static/videos/banner_video.mp4" type="video/mp4">
-      </video>
+      <div class="columns is-gapless">
+        <div class="column" style="flex: 0 0 63%;">
+          <img src="static/images/teaser_1.png" alt="Performance comparison showing neural model vs baselines" loading="lazy" style="width: 100%;"/>
+        </div>
+        <div class="column" style="flex: 0 0 37%;">
+          <img src="static/images/teaser_2.png" alt="Generalization to unseen garments" loading="lazy" style="width: 100%;"/>
+        </div>
+      </div>
       <!-- TODO: Replace with your video description -->
       <h2 class="subtitle has-text-centered">
-        Aliquam vitae elit ullamcorper tellus egestas pellentesque. Ut lacus tellus, maximus vel lectus at, placerat pretium mi. Maecenas dignissim tincidunt vestibulum. Sed consequat hendrerit nisl ut maximus. 
+        <strong>Performance comparison (left):</strong> Our neural local inter-reflection model yields lower error (RMSE, FLIP) compared to the direct illumination integrator ("Direct") and path tracer ("PT") in an equal time budget. <strong>Generalization to unseen garments (right):</strong> By learning inter-reflection effects conditioned on local geometric features and material properties, our model synthesizes high-fidelity multi-bounce effects for garments with unseen geometry and textures.
       </h2>
     </div>
   </div>
@@ -339,9 +371,13 @@
       <div class="column is-four-fifths">
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified">
+        <!-- <div class="content has-text-justified"> -->
           <!-- TODO: Replace with your paper abstract -->
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ullamcorper tellus sed ante aliquam tempus. Etiam porttitor urna feugiat nibh elementum, et tempor dolor mattis. Donec accumsan enim augue, a vulputate nisi sodales sit amet. Proin bibendum ex eget mauris cursus euismod nec et nibh. Maecenas ac gravida ante, nec cursus dui. Vivamus purus nibh, placerat ac purus eget, sagittis vestibulum metus. Sed vestibulum bibendum lectus gravida commodo. Pellentesque auctor leo vitae sagittis suscipit.
+            Realistic garment rendering requires simulating complex multi-bounce light paths within intricate fold geometries. In these regions, conventional path tracing is computationally expensive as light becomes trapped, necessitating high bounce counts for convergence. We observe that these local inter-reflections are highly localized and exhibit radiance patterns strongly correlated with local fold shapes.
+Based on these insights, we propose a neural local inter-reflection model that factorizes light transport into overall intensity and directional distribution. By learning the relationship between incident light, material properties, and a novel fold shape descriptor, our model approximates multi-bounce effects using a compact Spherical Harmonics representation. 
+Our approach demonstrates strong generalization to unseen geometries and various fabric textures without retraining. Compared to full path tracing, our method significantly reduces rendering time while preserving high visual fidelity.
+            <!-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ullamcorper tellus sed ante aliquam tempus. Etiam porttitor urna feugiat nibh elementum, et tempor dolor mattis. Donec accumsan enim augue, a vulputate nisi sodales sit amet. Proin bibendum ex eget mauris cursus euismod nec et nibh. Maecenas ac gravida ante, nec cursus dui. Vivamus purus nibh, placerat ac purus eget, sagittis vestibulum metus. Sed vestibulum bibendum lectus gravida commodo. Pellentesque auctor leo vitae sagittis suscipit. -->
           </p>
         </div>
       </div>
@@ -351,61 +387,358 @@
 <!-- End paper abstract -->
 
 
-<!-- Image carousel -->
+
+<!-- Gallery Section -->
 <section class="hero is-small">
   <div class="hero-body">
-    <div class="container">
-      <div id="results-carousel" class="carousel results-carousel">
-       <div class="item">
-        <!-- TODO: Replace with your research result images -->
-        <img src="static/images/carousel1.jpg" alt="First research result visualization" loading="lazy"/>
-        <!-- TODO: Replace with description of this result -->
-        <h2 class="subtitle has-text-centered">
-          First image description.
-        </h2>
+    <div class="container is-centered has-text-centered">
+      <h2 class="title">Gallery</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="static/images/teaser_1.png" alt="Performance comparison" class="gallery-image" onclick="openModal('static/images/teaser_1.png', '<strong>Figure 1 (left): Performance comparison.</strong> Our neural local inter-reflection model yields lower error (RMSE, FLIP) compared to the direct illumination integrator (&quot;Direct&quot;) and path tracer (&quot;PT&quot;) in an equal time budget.')" loading="lazy"/>
+        </div>
+        <div class="gallery-item">
+          <img src="static/images/teaser_2.png" alt="Generalization to unseen garments" class="gallery-image" onclick="openModal('static/images/teaser_2.png', '<strong>Figure 1 (right): Generalization to unseen garments.</strong> By learning inter-reflection effects conditioned on local geometric features and material properties, our model synthesizes high-fidelity multi-bounce effects for garments with unseen geometry and textures.')" loading="lazy"/>
+        </div>
+        <div class="gallery-item">
+          <img src="static/images/figures/fig3.png" alt="Visualization of descriptors" class="gallery-image" onclick="openModal('static/images/figures/fig3.png', '<strong>Figure 3: Visualization of descriptors.</strong> We visualize the input features and auxiliary information used to condition our neural inter-reflection model. (a) <em>Shape $\\phi_S \\in \\mathbb{R}^9$</em>: The Hill-Valley descriptor $\\phi_{hv} \\in \\mathbb{R}$ captures local concavity and is defined for both front and back surfaces due to the thin-shell nature of cloth. It is complemented by the polynomial descriptor $\\phi_{poly} \\in \\mathbb{R}^8$, which captures structural asymmetries essential for modeling the directional distribution. (b) <em>Normals</em>: The shading normal $\\vec{n}$ and neighborhood normal $\\vec{n}_\\mathcal{N}$ provide local and regional geometric context. These are auxiliary inputs required to compute the illumination descriptor. (c) <em>Incident illumination $\\phi_L \\in \\mathbb{R}^2$</em>: The illumination descriptor encodes the local light direction with respect to the shading and neighborhood normals. (d) <em>Material $\\phi_M \\in \\mathbb{R}$</em>: The diffuse albedo dictates energy attenuation across multiple light bounces.')" loading="lazy"/>
+        </div>
+        <div class="gallery-item">
+          <img src="static/images/figures/fig4.png" alt="Shape descriptors" class="gallery-image" onclick="openModal('static/images/figures/fig4.png', '<strong>Figure 4: Shape descriptors.</strong> (a) The Hill-Valley descriptor is computed via an iterative sphere fitting algorithm to find the maximum radius $r_{sphere}$ free from surface intersections. (b) Back side polynomial descriptors are derived via coordinate reflection across the local $xy$-plane.')" loading="lazy"/>
+        </div>
+        <div class="gallery-item">
+          <img src="static/images/figures/fig5.png" alt="Factorized network architecture" class="gallery-image" onclick="openModal('static/images/figures/fig5.png', '<strong>Figure 5: Factorized network architecture.</strong> To enable efficient evaluation of the local rendering equation, we factorize local light transport into intensity $f_{scale}$ and directional distribution $f_{dist}$. $f_{scale}$ predicts the total energy scaling $\\kappa$ based on the Hill-Valley descriptor $\\phi_{hv}$ and albedo $\\phi_M$. $f_{dist}$ predicts the estimated directional distribution encoded as SH-coefficients, which are evaluated at $\\omega_o$ and scaled by $\\kappa$ to yield the final color $c$.')" loading="lazy"/>
+        </div>
+        <div class="gallery-item">
+          <img src="static/images/figures/fig6.png" alt="Comparison with Neural Radiance Cache" class="gallery-image" onclick="openFig6Modal()" loading="lazy"/>
+        </div>
+        <div class="gallery-item">
+          <div class="fig7-combined gallery-image" onclick="openFig7CombinedModal()" alt="Figure 7 scenes">
+            <img src="static/images/figures/fig7_scene1.png" alt="Scene 1 results" loading="lazy"/>
+            <img src="static/images/figures/fig7_scene2.png" alt="Scene 2 results" loading="lazy"/>
+            <img src="static/images/figures/fig7_scene3.png" alt="Scene 3 results" loading="lazy"/>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <div class="fig8-combined gallery-image" onclick="openCombinedModal()" alt="Ablation study">
+            <img src="static/images/figures/fig8_1.png" alt="Ablation study - part 1" loading="lazy"/>
+            <img src="static/images/figures/fig8_2.png" alt="Ablation study - part 2" loading="lazy"/>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="static/images/figures/fig9.png" alt="Garment animation with precomputed descriptors" class="gallery-image" onclick="openModal('static/images/figures/fig9.png', '<strong>Figure 9: Garment animation with precomputed descriptors.</strong> We apply our method to deformed garments, by re-using the shape descriptors of the initial frame for all frames. Our method effectively captures the dynamic behavior of garment folds by leveraging the relative stability of their fundamental shapes over time. (Image resolution: $1024 \\times 1024$)')" loading="lazy"/>
+        </div>
+        <div class="gallery-item">
+          <img src="static/images/figures/fig10.png" alt="Effect of diffuse albedo parameter" class="gallery-image" onclick="openModal('static/images/figures/fig10.png', '<strong>Figure 10: Effect of diffuse albedo parameter $\\rho$.</strong> We analyze the rendering accuracy across different albedo values. The bottom row (&quot;Only High-Order&quot;) shows high-order components, computed by subtracting the direct illumination component from the path-traced full image. Our network successfully handles the gradual intensity increase with higher albedo. It also ensures that the intensity values of the high-order components in convex regions stay near zero, appearing as black regions in the hills of the skirt folds.')" loading="lazy"/>
+        </div>
+        <div class="gallery-item">
+          <img src="static/images/figures/fig11.png" alt="Generalization to unseen garments" class="gallery-image" onclick="openModal('static/images/figures/fig11.png', '<strong>Figure 11: Generalization to unseen garments.</strong> Our model, trained solely on the <em>Dress</em> item in Fig. 7, generalizes well to render plausible results for entirely new garment types without retraining. This is achieved by learning from position-invariant features and utilizing a probe-ray heuristic for visibility on novel geometries. Renders were produced at $1024 \\times 1024$ resolution with a constant albedo of $0.9$. Our method and the direct-only baseline use 128 samples-per-pixel (SPP), while the reference was generated using local PT with 2048 SPP.')" loading="lazy"/>
+        </div>
+        <div class="gallery-item">
+          <img src="static/images/figures/fig12.png" alt="Rendering garments of various textures" class="gallery-image" onclick="openModal('static/images/figures/fig12.png', '<strong>Figure 12: Rendering garments of various textures.</strong> By learning material-dependent effects, our model accurately renders various albedo textures despite being trained on monochromatic fabrics. We compare our results to path-traced references (&quot;Ref.&quot;) and report the relative RMSE. By utilizing stochastic RGB channel sampling, our method maintains high efficiency and visual realism, demonstrating robust performance across diverse texture patterns.')" loading="lazy"/>
+        </div>
+        <div class="gallery-item">
+          <img src="static/images/figures/fig13.png" alt="Supporting roughness control for specular materials" class="gallery-image" onclick="openModal('static/images/figures/fig13.png', '<strong>Figure 13: Supporting roughness control for specular materials.</strong> We can extend our neural model to support specular materials by adding specular reflectance and the roughness parameter $\\alpha$ to the material descriptor $\\phi_M$. (top) Qualitative comparison between our method and the reference ground truth across a range of roughness values ($\\alpha \\in [0.0, 0.8]$). (bottom) Corresponding FLIP error maps. Our model accurately reproduces the characteristic broadening of inter-reflection profiles and diminished specular highlights as the roughness $\\alpha$ increases. Quantitatively, both RMSE and FLIP errors exhibit a downward trend as $\\alpha$ increases, demonstrating that our SH-approximation is particularly effective at representing lower-frequency inter-reflection distributions inherent in more diffuse materials. The SPP is 128 and 1024 for ours and the reference, respectively.')" loading="lazy"/>
+        </div>
       </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel2.jpg" alt="Second research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-          Second image description.
-        </h2>
-      </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel3.jpg" alt="Third research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-         Third image description.
-       </h2>
-     </div>
-     <div class="item">
-      <!-- Your image here -->
-      <img src="static/images/carousel4.jpg" alt="Fourth research result visualization" loading="lazy"/>
-      <h2 class="subtitle has-text-centered">
-        Fourth image description.
-      </h2>
+    </div>
+  </div>
+</section>
+
+<!-- Modal for full-size image -->
+<div id="imageModal" class="modal">
+  <div class="modal-background" onclick="closeModal()"></div>
+  <div class="modal-content" style="width: 95vw; max-width: none;">
+    <div style="position: relative; background: white; border-radius: 8px; padding: 20px;">
+      <img id="modalImage" src="" alt="" style="width: 100%; height: auto; max-height: 85vh; object-fit: contain;">
+      <p id="modalCaption" class="has-text-centered" style="margin-top: 1rem; color: #333; font-size: 2.0rem;"></p>
+      <button class="modal-close is-large" onclick="closeModal()" aria-label="close"></button>
     </div>
   </div>
 </div>
-</div>
-</section>
-<!-- End image carousel -->
 
+<style>
+  .gallery-grid {
+    column-count: 3;
+    column-gap: 18px;
+    margin: 0;
+  }
 
+  .gallery-item {
+    break-inside: avoid;
+    margin-bottom: 20px;
+    display: inline-block;
+    width: 100%;
+  }
 
+  .gallery-image {
+    width: 100%;
+    height: auto;
+    cursor: pointer;
+    border-radius: 3px;
+    padding: 2px;
+    border: 2px solid #ddd;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .gallery-image:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  }
+
+  /* Responsive columns */
+  @media screen and (max-width: 768px) {
+    .gallery-grid {
+      column-count: 2;
+    }
+  }
+
+  @media screen and (max-width: 480px) {
+    .gallery-grid {
+      column-count: 1;
+    }
+  }
+
+  /* Cropping classes for specific images */
+  .crop-top-30 {
+    height: 200px;
+    object-fit: cover;
+    object-position: top;
+  }
+
+  .crop-top-50 {
+    height: 200px;
+    object-fit: cover;
+    object-position: top;
+  }
+
+  .crop-center {
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .crop-bottom {
+    height: 200px;
+    object-fit: cover;
+    object-position: bottom;
+  }
+
+  /* Figure 8 combined layout */
+  .fig8-combined {
+    display: flex;
+    gap: 5px;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 3px;
+    padding: 2px;
+    border: 2px solid #ddd;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .fig8-combined:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  }
+
+  .fig8-combined img {
+    flex: 1;
+    width: 50%;
+    height: auto;
+    border-radius: 3px;
+  }
+
+  /* Figure 7 combined layout - vertical stack */
+  .fig7-combined {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 3px;
+    padding: 2px;
+    border: 2px solid #ddd;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .fig7-combined:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  }
+
+  .fig7-combined img {
+    width: 100%;
+    height: auto;
+    border-radius: 3px;
+  }
+</style>
+
+<script>
+  function openModal(imageSrc, caption) {
+    const modal = document.getElementById('imageModal');
+    const modalImage = document.getElementById('modalImage');
+    const modalCaption = document.getElementById('modalCaption');
+
+    modalImage.src = imageSrc;
+    modalImage.alt = caption;
+    modalCaption.innerHTML = caption;
+    modal.classList.add('is-active');
+    document.body.style.overflow = 'hidden'; // Prevent body scroll
+
+    // Trigger MathJax rendering for the new content
+    if (window.MathJax) {
+      MathJax.typesetPromise([modalCaption]).catch(function (err) {
+        console.log(err.message);
+      });
+    }
+  }
+
+  function openFig6Modal() {
+    const modal = document.getElementById('imageModal');
+    const modalImage = document.getElementById('modalImage');
+    const modalCaption = document.getElementById('modalCaption');
+
+    modalImage.src = 'static/images/figures/fig6.png';
+    modalImage.alt = 'Figure 6: Comparison with Neural Radiance Cache';
+    modalCaption.innerHTML = '<strong>Figure 6: Comparison with Neural Radiance Cache (NRC).</strong> We compare the rendering quality and performance for dynamic scenes by varying the directional light\'s azimuthal angle. At $2048 \\times 2048$ resolution, our method yields temporally smooth and plausible results at 1 SPP by approximating aggregate multi-path effects in a single pass. In contrast, NRC fails to adapt instantaneously, causing inaccurate fold colors or light leaks. We report average FPS for the animation; note the device differences make FPS comparisons approximate.';
+    modal.classList.add('is-active');
+    document.body.style.overflow = 'hidden';
+
+    // Trigger MathJax rendering for the new content
+    if (window.MathJax) {
+      MathJax.typesetPromise([modalCaption]).catch(function (err) {
+        console.log(err.message);
+      });
+    }
+  }
+
+  function openCombinedModal() {
+    const modal = document.getElementById('imageModal');
+    const modalImage = document.getElementById('modalImage');
+    const modalCaption = document.getElementById('modalCaption');
+
+    // Create a container div for side-by-side images
+    modalImage.style.display = 'none';
+
+    // Remove any existing combined container
+    const existingContainer = modal.querySelector('.combined-images');
+    if (existingContainer) existingContainer.remove();
+
+    // Create new combined container
+    const combinedContainer = document.createElement('div');
+    combinedContainer.className = 'combined-images';
+    combinedContainer.style.cssText = 'display: flex; gap: 10px; width: 100%; max-height: 85vh;';
+
+    const img1 = document.createElement('img');
+    img1.src = 'static/images/figures/fig8_1.png';
+    img1.style.cssText = 'flex: 1; width: 50%; height: auto; object-fit: contain;';
+
+    const img2 = document.createElement('img');
+    img2.src = 'static/images/figures/fig8_2.png';
+    img2.style.cssText = 'flex: 1; width: 50%; height: auto; object-fit: contain;';
+
+    combinedContainer.appendChild(img1);
+    combinedContainer.appendChild(img2);
+
+    // Insert before caption
+    modalImage.parentNode.insertBefore(combinedContainer, modalCaption);
+    modalCaption.innerHTML = '<strong>Figure 8: Quantitative evaluation of environment map lighting.</strong> Our method achieves a lower error than direct rendering for a given time budget and a faster result than path tracing for the same SPP. The plots compare errors and times on a $512 \\times 512$ scene with environmental lighting at varying SPPs. The path depth of our method was set to 2 for the comparison with local PT and 3 for the comparison with PT.';
+    modal.classList.add('is-active');
+    document.body.style.overflow = 'hidden';
+
+    // Trigger MathJax rendering for the new content
+    if (window.MathJax) {
+      MathJax.typesetPromise([modalCaption]).catch(function (err) {
+        console.log(err.message);
+      });
+    }
+  }
+
+  function openFig7CombinedModal() {
+    const modal = document.getElementById('imageModal');
+    const modalImage = document.getElementById('modalImage');
+    const modalCaption = document.getElementById('modalCaption');
+
+    // Hide single image
+    modalImage.style.display = 'none';
+
+    // Remove any existing combined container
+    const existingContainer = modal.querySelector('.combined-images');
+    if (existingContainer) existingContainer.remove();
+
+    // Create new combined container for vertical stack
+    const combinedContainer = document.createElement('div');
+    combinedContainer.className = 'combined-images';
+    combinedContainer.style.cssText = 'display: flex; flex-direction: column; gap: 10px; width: 100%; max-height: 85vh; overflow-y: auto;';
+
+    const img1 = document.createElement('img');
+    img1.src = 'static/images/figures/fig7_scene1.png';
+    img1.style.cssText = 'width: 100%; height: auto; object-fit: contain;';
+
+    const img2 = document.createElement('img');
+    img2.src = 'static/images/figures/fig7_scene2.png';
+    img2.style.cssText = 'width: 100%; height: auto; object-fit: contain;';
+
+    const img3 = document.createElement('img');
+    img3.src = 'static/images/figures/fig7_scene3.png';
+    img3.style.cssText = 'width: 100%; height: auto; object-fit: contain;';
+
+    combinedContainer.appendChild(img1);
+    combinedContainer.appendChild(img2);
+    combinedContainer.appendChild(img3);
+
+    // Insert before caption
+    modalImage.parentNode.insertBefore(combinedContainer, modalCaption);
+    modalCaption.innerHTML = '<strong>Figure 7: Rendering with environment map lighting.</strong> We compare our method to direct illumination (&quot;Direct&quot;) and full path tracing (&quot;PT&quot;). Our model, trained only on directional lights, is compatible with environment map lighting and accurately captures the intensity of folds of various scales. By efficiently approximating local multi-bounce effects, our method can afford a higher SPP within an equal time budget compared to PT, resulting in lower variance and RMSE. We provide quantitative analysis in Fig. 8. For this experiment, a separate network is trained for each garment to utilize the ASG-based visibility. (Image resolution: $2048 \\times 2048$)';
+    modal.classList.add('is-active');
+    document.body.style.overflow = 'hidden';
+
+    // Trigger MathJax rendering for the new content
+    if (window.MathJax) {
+      MathJax.typesetPromise([modalCaption]).catch(function (err) {
+        console.log(err.message);
+      });
+    }
+  }
+
+  function closeModal() {
+    const modal = document.getElementById('imageModal');
+    const modalImage = document.getElementById('modalImage');
+
+    // Clean up combined container
+    const combinedContainer = modal.querySelector('.combined-images');
+    if (combinedContainer) combinedContainer.remove();
+
+    // Restore normal image display
+    modalImage.style.display = 'block';
+
+    modal.classList.remove('is-active');
+    document.body.style.overflow = ''; // Restore body scroll
+  }
+
+  // Close modal when pressing Escape key
+  document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+      closeModal();
+    }
+  });
+</script>
+<!-- End Gallery -->
 
 <!-- Youtube video -->
 <section class="hero is-small is-light">
   <div class="hero-body">
-    <div class="container">
+    <div class="container is-centered has-text-centered">
       <!-- Paper video. -->
-      <h2 class="title is-3">Video Presentation</h2>
+      <h2 class="title">Supplementary Video</h2>
       <div class="columns is-centered has-text-centered">
         <div class="column is-four-fifths">
           
-          <div class="publication-video">
-            <!-- TODO: Replace with your YouTube video ID -->
-            <iframe src="https://www.youtube.com/embed/JkaxUblCGz0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+          <div class="publication-video" style="position: relative; padding-bottom: 0; height: auto;">
+            <video controls width="100%" height="400px" preload="metadata" style="position: relative; border-radius: 16px;">
+              <source src="static/videos/suppl.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
           </div>
         </div>
       </div>
@@ -416,36 +749,37 @@
 
 
 <!-- Video carousel -->
+<!-- 
 <section class="hero is-small">
   <div class="hero-body">
     <div class="container">
       <h2 class="title is-3">Another Carousel</h2>
       <div id="results-carousel" class="carousel results-carousel">
         <div class="item item-video1">
-          <!-- TODO: Add poster image for better preview -->
+          TODO: Add poster image for better preview
           <video poster="" id="video1" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
+            Your video file here
             <source src="static/videos/carousel1.mp4" type="video/mp4">
           </video>
         </div>
         <div class="item item-video2">
-          <!-- TODO: Add poster image for better preview -->
+          TODO: Add poster image for better preview
           <video poster="" id="video2" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
+            Your video file here
             <source src="static/videos/carousel2.mp4" type="video/mp4">
           </video>
         </div>
         <div class="item item-video3">
-          <!-- TODO: Add poster image for better preview -->
+          TODO: Add poster image for better preview
           <video poster="" id="video3" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
+            Your video file here
             <source src="static/videos/carousel3.mp4" type="video/mp4">
           </video>
         </div>
       </div>
     </div>
   </div>
-</section>
+</section> -->
 <!-- End video carousel -->
 
 
@@ -454,18 +788,18 @@
 
 
 <!-- Paper poster -->
-<section class="hero is-small is-light">
+<!-- <section class="hero is-small is-light">
   <div class="hero-body">
     <div class="container">
       <h2 class="title">Poster</h2>
 
-      <!-- TODO: Replace with your poster PDF -->
+      TODO: Replace with your poster PDF
       <iframe  src="static/pdfs/sample.pdf" width="100%" height="550">
           </iframe>
         
       </div>
     </div>
-  </section>
+  </section> -->
 <!--End paper poster -->
 
 
@@ -480,13 +814,7 @@
           <span class="copy-text">Copy</span>
         </button>
       </div>
-      <pre id="bibtex-code"><code>@article{YourPaperKey2024,
-  title={Your Paper Title Here},
-  author={First Author and Second Author and Third Author},
-  journal={Conference/Journal Name},
-  year={2024},
-  url={https://your-domain.com/your-project-page}
-}</code></pre>
+      <pre id="bibtex-code"><code>Coming Soon!</code></pre>
     </div>
 </section>
 <!--End BibTex citation -->
