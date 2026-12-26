@@ -24,7 +24,7 @@
   <!-- TODO: Same as description above -->
   <meta property="og:description" content="A neural local inter-reflection model that factorizes light transport for efficient rendering of garment folds with high visual fidelity.">
   <!-- TODO: Replace with your actual website URL -->
-  <meta property="og:url" content="https://spock-the-wizard.super.site/">
+  <meta property="og:url" content="https://spock-the-wizard.github.io/garment-fold-rendering/">
   <!-- TODO: Create a 1200x630px preview image and update path -->
   <meta property="og:image" content="https://spock-the-wizard.github.io/garment-fold-rendering/static/images/teaser_2.png">
   <meta property="og:image:width" content="1200">
@@ -38,10 +38,6 @@
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <!-- TODO: Replace with your lab/institution Twitter handle -->
-  <meta name="twitter:site" content="@YOUR_TWITTER_HANDLE">
-  <!-- TODO: Replace with first author's Twitter handle -->
-  <meta name="twitter:creator" content="@AUTHOR_TWITTER_HANDLE">
   <!-- TODO: Same as paper title above -->
   <meta name="twitter:title" content="Neural Local Inter-reflection Modeling for Garment Fold Rendering">
   <!-- TODO: Same as description above -->
@@ -112,7 +108,6 @@
       }
     };
   </script>
-  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
   <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
   <!-- Defer non-critical JavaScript -->
@@ -175,13 +170,13 @@
     "datePublished": "2026-01-01",
     "publisher": {
       "@type": "Organization",
-      "name": "CONFERENCE_OR_JOURNAL_NAME"
+      "name": "Computer Graphics Forum (Eurographics 2026)"
     },
     "url": "https://spock-the-wizard.github.io/garment-fold-rendering/",
     "image": "https://spock-the-wizard.github.io/garment-fold-rendering/static/images/teaser_2.png",
     "keywords": ["garment rendering", "inter-reflection", "neural rendering"],
     "abstract": "Realistic garment rendering requires simulating complex multi-bounce light paths within intricate fold geometries. In these regions, conventional path tracing is computationally expensive as light becomes trapped, necessitating high bounce counts for convergence. We observe that these local inter-reflections are highly localized and exhibit radiance patterns strongly correlated with local fold shapes. Based on these insights, we propose a neural local inter-reflection model that factorizes light transport into overall intensity and directional distribution. By learning the relationship between incident light, material properties, and a novel fold shape descriptor, our model approximates multi-bounce effects using a compact Spherical Harmonics representation. Our approach demonstrates strong generalization to unseen geometries and various fabric textures without retraining. Compared to full path tracing, our method significantly reduces rendering time while preserving high visual fidelity.",
-    "citation": "BIBTEX_CITATION_HERE",
+    "citation": "https://doi.org/10.1111/cgf.70348",
     "isAccessibleForFree": true,
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "mainEntity": {
@@ -208,11 +203,7 @@
     "@type": "Organization",
     "name": "Computer Graphics Lab @ POSTECH",
     "url": "https://cg.postech.ac.kr/",
-    "logo": "https://YOUR_DOMAIN.com/static/images/favicon/favicon.ico",
-    "sameAs": [
-      "https://twitter.com/YOUR_TWITTER_HANDLE",
-      "https://github.com/YOUR_GITHUB_USERNAME"
-    ]
+    "logo": "https://spock-the-wizard.github.io/garment-fold-rendering/static/images/favicon/favicon.ico"
   }
   </script>
 </head>
@@ -243,7 +234,7 @@
         <a href="https://spock-the-wizard.github.io/shape-adaptive-IR/" class="work-item" target="_blank">
           <div class="work-info">
             <!-- TODO: Replace with actual paper title -->
-            <h5>Inverse Rendering of Translucent Objects using Shape-adaptive Importance Sampling</h5>
+            <h5>Inverse Rendering of Translucent Objects with Shape-Adaptive Importance Sampling</h5>
             <!-- TODO: Replace with brief description -->
             <p>A finite-difference method for accurately estimating scattering parameter gradients using a neural shape-adaptive BSSRDF.</p>
             <!-- TODO: Replace with venue and year -->
@@ -283,11 +274,11 @@
             <div class="is-size-5 publication-authors">
               <!-- TODO: Replace with your paper authors and their personal links -->
               <span class="author-block">
-                <a href="https://spock-the-wizard.super.site/" target="_blank">Jooeun Son</a><sup class="inst-sup">1</sup>,</span>
+                <a href="https://spock-the-wizard.github.io/" target="_blank">Jooeun Son</a><sup class="inst-sup">1</sup>,</span>
                 <span class="author-block">
                   <a href="https://ryunuri.github.io/" target="_blank">Nuri Ryu</a><sup class="inst-sup">1</sup>,</span>
                   <span class="author-block">
-                    <a href="THIRD AUTHOR PERSONAL LINK" target="_blank">Gyoonseo Kim</a><sup class="inst-sup">1</sup>,
+                    Gyoonseo Kim<sup class="inst-sup">1</sup>,
                   </span>
                   <span class="author-block">
                     <a href="https://sites.google.com/view/jooholee" target="_blank">Joo Ho Lee</a><sup class="inst-sup">2</sup>,
@@ -330,8 +321,7 @@
 
 
                   <span class="link-block">
-                    <a href="https://github.com/YOUR REPO HERE" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
+                    <a class="external-link button is-normal is-rounded is-dark" disabled>
                     <span class="icon">
                       <i class="fab fa-github"></i>
                     </span>
